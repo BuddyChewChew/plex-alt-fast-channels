@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T13:15:16.288240+00:00",
+  "generated": "2026-11-30T17:37:06.999049+00:00",
   "channels": {
     "us": {
       "66635fc0ca7b22f4c3a2d743": {
@@ -4372,10 +4372,10 @@
       },
       "690549d77a3fc35d95153b9e": {
         "id": "6a1610bebdf296985fd95603-690549d77a3fc35d95153b9e",
-        "slug": "americas-funniest-home-videos",
+        "slug": "americas-funniest-home-videos-holiday-edition",
         "gridKey": "690549d77a3fc35d95153b9e",
-        "name": "America’s Funniest Home Videos",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/7f49eb97-4926-4302-8710-0b4e64f7560b/Americas_Funniest_Home_Video_AFHV_LogoA_Color_1500x1000.png",
+        "name": "America's Funniest Home Videos: Holiday Edition",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/50b23a80-df7b-4181-96f0-58c3a9406fa0/PLEX__LOGO_HOLIDAYEDITION_1500X1000_-_Ariana_Levi.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-690549d77a3fc35d95153b9e.m3u8",
         "genres": [
@@ -4658,10 +4658,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "6a1610bebdf296985fd95603-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -12291,10 +12291,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "647f8d22a2fc3fadb4721685-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -17688,10 +17688,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "64305451fc3be5947773c339-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/64305451fc3be5947773c339-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -21876,10 +21876,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "697140a85d851f5e69414688-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/697140a85d851f5e69414688-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -25583,10 +25583,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "5e20b730f2f8d5003d739db7-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -29186,10 +29186,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "608049aefa2b8ae93c2c3a63-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/608049aefa2b8ae93c2c3a63-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -32841,10 +32841,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "643054b1fc3be59477853717-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/643054b1fc3be59477853717-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -36106,10 +36106,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "6430aa45fc3be5947780904e-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/6430aa45fc3be5947780904e-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -38994,10 +38994,10 @@
       },
       "6674c3c0a9c715b93ca6ca94": {
         "id": "635177ecff6cd5445d7f9b0b-6674c3c0a9c715b93ca6ca94",
-        "slug": "infast-3",
+        "slug": "ironboar-tv",
         "gridKey": "6674c3c0a9c715b93ca6ca94",
-        "name": "INFAST",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/4666b637-4f08-4851-810f-1c6c455ec5f6/INFAST_logo_dark_-_brittany_benton.png",
+        "name": "IRONBOAR TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/088c1606-a936-4e67-a234-b5d8d1eef17c/IRONBOAR_Logo_Portrait_ColorRDX.png",
         "callSign": "",
         "key": "/library/parts/635177ecff6cd5445d7f9b0b-6674c3c0a9c715b93ca6ca94.m3u8",
         "genres": [
@@ -39384,10 +39384,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "635177ecff6cd5445d7f9b0b-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/635177ecff6cd5445d7f9b0b-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -42636,10 +42636,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "646546f35db8ada4c8edd7e5-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/646546f35db8ada4c8edd7e5-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -45433,10 +45433,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "698f7631338300003d436270-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/698f7631338300003d436270-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -47853,10 +47853,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "5e20b730f2f8d5003d739db7-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -50143,10 +50143,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "5e20b730f2f8d5003d739db7-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -52979,10 +52979,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "5e20b730f2f8d5003d739db7-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -55945,10 +55945,10 @@
       },
       "67884bd6d37f2fd48d6220db": {
         "id": "5e20b730f2f8d5003d739db7-67884bd6d37f2fd48d6220db",
-        "slug": "creator-television",
+        "slug": "creator-tv",
         "gridKey": "67884bd6d37f2fd48d6220db",
-        "name": "Creator Television",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",
+        "name": "Creator TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-67884bd6d37f2fd48d6220db.m3u8",
         "genres": [
@@ -57128,10 +57128,10 @@
       },
       "688d35f9324d7b6bc1161d81": {
         "id": "5e20b730f2f8d5003d739db7-688d35f9324d7b6bc1161d81",
-        "slug": "xite-ultimate-throwback",
+        "slug": "xite-kerst",
         "gridKey": "688d35f9324d7b6bc1161d81",
-        "name": "XITE Ultimate Throwback",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/dfa33df7-2ed4-4cdb-b375-c40bdfbe3880/xiteultimatethrowback_logo_light_-_Arlette_FiranRDX.png",
+        "name": "XITE Kerst",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a20ef8e8-691f-4da5-a8bf-062501ff7511/PLEX_XITE_KERST_White_Transparent_1500x1000_-_Arlette_FiranRDX.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-688d35f9324d7b6bc1161d81.m3u8",
         "genres": [
