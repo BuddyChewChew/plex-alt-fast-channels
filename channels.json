@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T23:44:09.006203+00:00",
+  "generated": "2026-12-21T02:54:57.521758+00:00",
   "channels": {
     "us": {
       "66635fc0ca7b22f4c3a2d743": {
@@ -88,6 +88,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/17192c32-77cd-4da0-bc8e-e64836d08592/AMCN_TWDU_Plex_logo_dark_v01.png",
         "callSign": "TWDU",
         "key": "/library/parts/6a1610bebdf296985fd95603-5fc705ff2f220e002d5e6bce.m3u8",
+        "genres": [
+          "Bingeworthy"
+        ],
+        "region": "us"
+      },
+      "6b18e94f65d0dd4bd8e349ef": {
+        "id": "6a1610bebdf296985fd95603-6b18e94f65d0dd4bd8e349ef",
+        "slug": "narcos",
+        "gridKey": "6b18e94f65d0dd4bd8e349ef",
+        "name": "Narcos",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/f9220b6e-75cf-42b6-bc16-9155867ba8ff/Channel_Logo_Narcos_Gold.png",
+        "callSign": "",
+        "key": "/library/parts/6a1610bebdf296985fd95603-6b18e94f65d0dd4bd8e349ef.m3u8",
         "genres": [
           "Bingeworthy"
         ],
@@ -2524,6 +2537,19 @@
         ],
         "region": "us"
       },
+      "6b18574949bc70a6ef3f833f": {
+        "id": "6a1610bebdf296985fd95603-6b18574949bc70a6ef3f833f",
+        "slug": "locked-on-nfl",
+        "gridKey": "6b18574949bc70a6ef3f833f",
+        "name": "Locked On NFL",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/f32bcfec-7b3d-4b3d-b4e2-4cca6138eeaa/NFL-Logo_-_Ross_JacksonColor_WHTRDX.png",
+        "callSign": "",
+        "key": "/library/parts/6a1610bebdf296985fd95603-6b18574949bc70a6ef3f833f.m3u8",
+        "genres": [
+          "Sports"
+        ],
+        "region": "us"
+      },
       "6b184f8e49bc70a6ef3f8331": {
         "id": "6a1610bebdf296985fd95603-6b184f8e49bc70a6ef3f8331",
         "slug": "locked-on-sports-today",
@@ -3501,10 +3527,10 @@
       },
       "6995ed8173f56d61dc078f0d": {
         "id": "6a1610bebdf296985fd95603-6995ed8173f56d61dc078f0d",
-        "slug": "circle-country",
+        "slug": "porchlight",
         "gridKey": "6995ed8173f56d61dc078f0d",
-        "name": "Circle Country",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/1bbe4043-dc4c-4534-9ae4-c0ad8694754e/circleLight_Logo__3_.png",
+        "name": "Porchlight",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/4fadb20f-3e38-4fde-aa12-c3b76404a885/porchlight_WHT_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-6995ed8173f56d61dc078f0d.m3u8",
         "genres": [
@@ -3608,7 +3634,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -4352,6 +4378,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/85978f12-c83c-4ef0-983d-8d215a49c62b/BET_TP_COMEDY_LOGO_VARIATION_2_-_Gabe_Evans.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-66635c20ca7b22f4c3a2d73f.m3u8",
+        "genres": [
+          "Comedy"
+        ],
+        "region": "us"
+      },
+      "6b18ea6265d0dd4bd8e349f1": {
+        "id": "6a1610bebdf296985fd95603-6b18ea6265d0dd4bd8e349f1",
+        "slug": "f-is-for-family",
+        "gridKey": "6b18ea6265d0dd4bd8e349f1",
+        "name": "F is for Family",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c8fd04d5-e9a3-49d2-a0a6-5268223ecd3a/Channel_Logo_F_is_for_Family_Gold.png",
+        "callSign": "",
+        "key": "/library/parts/6a1610bebdf296985fd95603-6b18ea6265d0dd4bd8e349f1.m3u8",
         "genres": [
           "Comedy"
         ],
@@ -5197,6 +5236,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/67743737-1d9b-45b6-b03f-82175707147c/today_all_day_logo.png",
         "callSign": "PK20",
         "key": "/library/parts/6a1610bebdf296985fd95603-5fc70600598c41002da3dd39.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "us"
+      },
+      "6afb4420edcb10e3905207ea": {
+        "id": "6a1610bebdf296985fd95603-6afb4420edcb10e3905207ea",
+        "slug": "amazon-live",
+        "gridKey": "6afb4420edcb10e3905207ea",
+        "name": "Amazon Live",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/0b23dd28-70b0-4b3e-a23e-ca0c799f8b53/7062_-_US_-_Amazon_Live_x_Plex_Partnership_Logo_Full_ColorWHTTEXT.png",
+        "callSign": "",
+        "key": "/library/parts/6a1610bebdf296985fd95603-6afb4420edcb10e3905207ea.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -6723,19 +6775,6 @@
         ],
         "region": "us"
       },
-      "6615522e50e81fa51eb0df60": {
-        "id": "6a1610bebdf296985fd95603-6615522e50e81fa51eb0df60",
-        "slug": "sonic-the-hedgehog",
-        "gridKey": "6615522e50e81fa51eb0df60",
-        "name": "Sonic The Hedgehog",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/dd0dbbb3-6169-4a44-976e-41598a438f2b/channel_logo_1500x1000_dark.png.png",
-        "callSign": "",
-        "key": "/library/parts/6a1610bebdf296985fd95603-6615522e50e81fa51eb0df60.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "us"
-      },
       "65fb337f00433c8a0799ce98": {
         "id": "6a1610bebdf296985fd95603-65fb337f00433c8a0799ce98",
         "slug": "pbs-retro",
@@ -6801,19 +6840,6 @@
         ],
         "region": "us"
       },
-      "6615522e50e81fa51eb0df61": {
-        "id": "6a1610bebdf296985fd95603-6615522e50e81fa51eb0df61",
-        "slug": "teletubbies",
-        "gridKey": "6615522e50e81fa51eb0df61",
-        "name": "Teletubbies",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f50e841a-8e39-441c-a7de-aa5925e6171a/teled39375085042573d5d6d78b53aca27b8.png",
-        "callSign": "",
-        "key": "/library/parts/6a1610bebdf296985fd95603-6615522e50e81fa51eb0df61.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "us"
-      },
       "69333216ac5b3f9f53442374": {
         "id": "6a1610bebdf296985fd95603-69333216ac5b3f9f53442374",
         "slug": "baby-einstein",
@@ -6835,19 +6861,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/38d8759c-fb94-4154-ba4d-8450e99662cd/FilmRiseLogo_WigglesClassic_Color_Logo.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-68e0371d8bbd79d66c631ab2.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "us"
-      },
-      "6615522e50e81fa51eb0df62": {
-        "id": "6a1610bebdf296985fd95603-6615522e50e81fa51eb0df62",
-        "slug": "strawberry-shortcake",
-        "gridKey": "6615522e50e81fa51eb0df62",
-        "name": "Strawberry Shortcake",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a74135d4-23d5-4486-befc-af04b17b733b/strawberryshortcakeSSC_plex_color_logo_-_Chelsea_BandiRDX.png",
-        "callSign": "",
-        "key": "/library/parts/6a1610bebdf296985fd95603-6615522e50e81fa51eb0df62.m3u8",
         "genres": [
           "Kids & Family"
         ],
@@ -8478,6 +8491,19 @@
         ],
         "region": "us"
       },
+      "6b18e76365d0dd4bd8e349ed": {
+        "id": "6a1610bebdf296985fd95603-6b18e76365d0dd4bd8e349ed",
+        "slug": "genie-k-movie",
+        "gridKey": "6b18e76365d0dd4bd8e349ed",
+        "name": "Genie K-Movie",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/85a98889-aeae-4538-a061-e99e1200f834/Kgenie_movie_WHT_red.png",
+        "callSign": "",
+        "key": "/library/parts/6a1610bebdf296985fd95603-6b18e76365d0dd4bd8e349ed.m3u8",
+        "genres": [
+          "Global"
+        ],
+        "region": "us"
+      },
       "68b9f5a3d60e5dd29263c7ac": {
         "id": "6a1610bebdf296985fd95603-68b9f5a3d60e5dd29263c7ac",
         "slug": "new-kfood",
@@ -9242,6 +9268,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/206987e1-6423-471b-b314-b0e8d22284f5/AMCN_TWDU_Plex_logo_dark_v01.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-6a206bac6c6354dc02aa8c95.m3u8",
+        "genres": [
+          "Bingeworthy"
+        ],
+        "region": "ca"
+      },
+      "6b18e94f65d0dd4bd8e349ef": {
+        "id": "647f8d22a2fc3fadb4721685-6b18e94f65d0dd4bd8e349ef",
+        "slug": "narcos",
+        "gridKey": "6b18e94f65d0dd4bd8e349ef",
+        "name": "Narcos",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/f9220b6e-75cf-42b6-bc16-9155867ba8ff/Channel_Logo_Narcos_Gold.png",
+        "callSign": "",
+        "key": "/library/parts/647f8d22a2fc3fadb4721685-6b18e94f65d0dd4bd8e349ef.m3u8",
         "genres": [
           "Bingeworthy"
         ],
@@ -11550,10 +11589,10 @@
       },
       "6995ed8173f56d61dc078f0d": {
         "id": "647f8d22a2fc3fadb4721685-6995ed8173f56d61dc078f0d",
-        "slug": "circle-country",
+        "slug": "porchlight",
         "gridKey": "6995ed8173f56d61dc078f0d",
-        "name": "Circle Country",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/1bbe4043-dc4c-4534-9ae4-c0ad8694754e/circleLight_Logo__3_.png",
+        "name": "Porchlight",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/4fadb20f-3e38-4fde-aa12-c3b76404a885/porchlight_WHT_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-6995ed8173f56d61dc078f0d.m3u8",
         "genres": [
@@ -11722,7 +11761,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -12102,6 +12141,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/fb5704c7-3992-49f6-b534-11158f20604e/AngerManagement_logodark_1500x1000_-_Chris_Connors.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-6303ca568a01b5d4dae57d0e.m3u8",
+        "genres": [
+          "Comedy"
+        ],
+        "region": "ca"
+      },
+      "6b18ea6265d0dd4bd8e349f1": {
+        "id": "647f8d22a2fc3fadb4721685-6b18ea6265d0dd4bd8e349f1",
+        "slug": "f-is-for-family",
+        "gridKey": "6b18ea6265d0dd4bd8e349f1",
+        "name": "F is for Family",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c8fd04d5-e9a3-49d2-a0a6-5268223ecd3a/Channel_Logo_F_is_for_Family_Gold.png",
+        "callSign": "",
+        "key": "/library/parts/647f8d22a2fc3fadb4721685-6b18ea6265d0dd4bd8e349f1.m3u8",
         "genres": [
           "Comedy"
         ],
@@ -13784,32 +13836,6 @@
         ],
         "region": "ca"
       },
-      "6615522e50e81fa51eb0df61": {
-        "id": "647f8d22a2fc3fadb4721685-6615522e50e81fa51eb0df61",
-        "slug": "teletubbies",
-        "gridKey": "6615522e50e81fa51eb0df61",
-        "name": "Teletubbies",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f50e841a-8e39-441c-a7de-aa5925e6171a/teled39375085042573d5d6d78b53aca27b8.png",
-        "callSign": "",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-6615522e50e81fa51eb0df61.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "ca"
-      },
-      "6615522e50e81fa51eb0df62": {
-        "id": "647f8d22a2fc3fadb4721685-6615522e50e81fa51eb0df62",
-        "slug": "strawberry-shortcake",
-        "gridKey": "6615522e50e81fa51eb0df62",
-        "name": "Strawberry Shortcake",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a74135d4-23d5-4486-befc-af04b17b733b/strawberryshortcakeSSC_plex_color_logo_-_Chelsea_BandiRDX.png",
-        "callSign": "",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-6615522e50e81fa51eb0df62.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "ca"
-      },
       "644a69895b1d51b6a8d18609": {
         "id": "647f8d22a2fc3fadb4721685-644a69895b1d51b6a8d18609",
         "slug": "power-rangers",
@@ -13818,19 +13844,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/3d7679fb-6db0-4363-a85e-fe59abff5cf9/PWR_Logo_1500x1000_-_lucas_arechaga.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-644a69895b1d51b6a8d18609.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "ca"
-      },
-      "6615522e50e81fa51eb0df60": {
-        "id": "647f8d22a2fc3fadb4721685-6615522e50e81fa51eb0df60",
-        "slug": "sonic-the-hedgehog",
-        "gridKey": "6615522e50e81fa51eb0df60",
-        "name": "Sonic The Hedgehog",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/dd0dbbb3-6169-4a44-976e-41598a438f2b/channel_logo_1500x1000_dark.png.png",
-        "callSign": "",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-6615522e50e81fa51eb0df60.m3u8",
         "genres": [
           "Kids & Family"
         ],
@@ -14481,6 +14494,19 @@
         "logo": "https://provider-static.plex.tv/7/epg/channels/logos/gracenote/7aca1592fc47bf951d6dcbf77109a98d.png",
         "callSign": "JYSAUCE",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-6a0373bd58b72ffa94d84b6a.m3u8",
+        "genres": [
+          "Global"
+        ],
+        "region": "ca"
+      },
+      "6b18e76365d0dd4bd8e349ed": {
+        "id": "647f8d22a2fc3fadb4721685-6b18e76365d0dd4bd8e349ed",
+        "slug": "genie-k-movie",
+        "gridKey": "6b18e76365d0dd4bd8e349ed",
+        "name": "Genie K-Movie",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/85a98889-aeae-4538-a061-e99e1200f834/Kgenie_movie_WHT_red.png",
+        "callSign": "",
+        "key": "/library/parts/647f8d22a2fc3fadb4721685-6b18e76365d0dd4bd8e349ed.m3u8",
         "genres": [
           "Global"
         ],
@@ -17010,6 +17036,32 @@
         ],
         "region": "gb"
       },
+      "6b18a5585516ad63ee8c30df": {
+        "id": "64305451fc3be5947773c339-6b18a5585516ad63ee8c30df",
+        "slug": "swamp-people",
+        "gridKey": "6b18a5585516ad63ee8c30df",
+        "name": "Swamp People",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a249a283-9794-45a3-81eb-6fc2e5ed95cc/Swamp_People_channel_logo_4c_1500x1000.png",
+        "callSign": "",
+        "key": "/library/parts/64305451fc3be5947773c339-6b18a5585516ad63ee8c30df.m3u8",
+        "genres": [
+          "Reality"
+        ],
+        "region": "gb"
+      },
+      "6b189fef64a181a6e9811cef": {
+        "id": "64305451fc3be5947773c339-6b189fef64a181a6e9811cef",
+        "slug": "mountain-men",
+        "gridKey": "6b189fef64a181a6e9811cef",
+        "name": "Mountain Men",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/6bf98a81-1c47-4b96-b2df-209ba877e4d9/Mountain_Men_channel_logo_4c_1500x1000.png",
+        "callSign": "",
+        "key": "/library/parts/64305451fc3be5947773c339-6b189fef64a181a6e9811cef.m3u8",
+        "genres": [
+          "Reality"
+        ],
+        "region": "gb"
+      },
       "6515fa752ff655e77635c626": {
         "id": "64305451fc3be5947773c339-6515fa752ff655e77635c626",
         "slug": "the-osbournes",
@@ -17327,7 +17379,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/64305451fc3be5947773c339-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -18557,6 +18609,19 @@
         ],
         "region": "gb"
       },
+      "699df1c15ca3d4c9d62d753b": {
+        "id": "64305451fc3be5947773c339-699df1c15ca3d4c9d62d753b",
+        "slug": "flipping-nation-2",
+        "gridKey": "699df1c15ca3d4c9d62d753b",
+        "name": "Flipping Nation",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a1bc058b-09e8-4e49-8e83-5e83f1ea96cc/Flipping_Nation_Logo_COLOR_RDX.png",
+        "callSign": "",
+        "key": "/library/parts/64305451fc3be5947773c339-699df1c15ca3d4c9d62d753b.m3u8",
+        "genres": [
+          "Food, Home & Culture"
+        ],
+        "region": "gb"
+      },
       "66a2db3d94b6a49cb5054d79": {
         "id": "64305451fc3be5947773c339-66a2db3d94b6a49cb5054d79",
         "slug": "escape-to-the-country",
@@ -18583,6 +18648,19 @@
         ],
         "region": "gb"
       },
+      "672948f0297d4ea7584a2e13": {
+        "id": "64305451fc3be5947773c339-672948f0297d4ea7584a2e13",
+        "slug": "the-martha-stewart-channel",
+        "gridKey": "672948f0297d4ea7584a2e13",
+        "name": "The Martha Stewart Channel",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a0aadc76-1caf-419f-83c7-ff8e066355a7/MSChannel_Logo_Light_-_Kimberly_DumerRDX.png",
+        "callSign": "",
+        "key": "/library/parts/64305451fc3be5947773c339-672948f0297d4ea7584a2e13.m3u8",
+        "genres": [
+          "Food, Home & Culture"
+        ],
+        "region": "gb"
+      },
       "684c2379e32026b0c1f53793": {
         "id": "64305451fc3be5947773c339-684c2379e32026b0c1f53793",
         "slug": "million-dollar-dream-home",
@@ -18591,6 +18669,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/305dc437-2a99-4e98-a872-08ae23e102f6/MDDH_WHITE_-_Principal_MediaRDX__1_.png",
         "callSign": "",
         "key": "/library/parts/64305451fc3be5947773c339-684c2379e32026b0c1f53793.m3u8",
+        "genres": [
+          "Food, Home & Culture"
+        ],
+        "region": "gb"
+      },
+      "6a300f72bab8b975e87ccc71": {
+        "id": "64305451fc3be5947773c339-6a300f72bab8b975e87ccc71",
+        "slug": "tiny-house-nation-4",
+        "gridKey": "6a300f72bab8b975e87ccc71",
+        "name": "Tiny House Nation",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/54db932e-0058-491b-8e67-62870796c10b/Tiny_House_Nation_Logo_STACKED_COLOR_RDX.png",
+        "callSign": "",
+        "key": "/library/parts/64305451fc3be5947773c339-6a300f72bab8b975e87ccc71.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -18630,19 +18721,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/3c0c4e91-aeeb-473d-99b2-fbcc208bbcb9/GBM_Logo_Ashleigh_Dark_and_Light.png",
         "callSign": "",
         "key": "/library/parts/64305451fc3be5947773c339-64704596e536e0faaf10be9b.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "gb"
-      },
-      "699df1c15ca3d4c9d62d753b": {
-        "id": "64305451fc3be5947773c339-699df1c15ca3d4c9d62d753b",
-        "slug": "flipping-nation-2",
-        "gridKey": "699df1c15ca3d4c9d62d753b",
-        "name": "Flipping Nation",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a1bc058b-09e8-4e49-8e83-5e83f1ea96cc/Flipping_Nation_Logo_COLOR_RDX.png",
-        "callSign": "",
-        "key": "/library/parts/64305451fc3be5947773c339-699df1c15ca3d4c9d62d753b.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -18695,19 +18773,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/347380b0-d74b-425a-88ee-ccb54054203e/wedocars_red_white_logo.png",
         "callSign": "",
         "key": "/library/parts/64305451fc3be5947773c339-6ad29dac5374a1e72d134647.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "gb"
-      },
-      "672948f0297d4ea7584a2e13": {
-        "id": "64305451fc3be5947773c339-672948f0297d4ea7584a2e13",
-        "slug": "the-martha-stewart-channel",
-        "gridKey": "672948f0297d4ea7584a2e13",
-        "name": "The Martha Stewart Channel",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a0aadc76-1caf-419f-83c7-ff8e066355a7/MSChannel_Logo_Light_-_Kimberly_DumerRDX.png",
-        "callSign": "",
-        "key": "/library/parts/64305451fc3be5947773c339-672948f0297d4ea7584a2e13.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -18778,14 +18843,14 @@
         ],
         "region": "gb"
       },
-      "6a300f72bab8b975e87ccc71": {
-        "id": "64305451fc3be5947773c339-6a300f72bab8b975e87ccc71",
-        "slug": "tiny-house-nation-4",
-        "gridKey": "6a300f72bab8b975e87ccc71",
-        "name": "Tiny House Nation",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/54db932e-0058-491b-8e67-62870796c10b/Tiny_House_Nation_Logo_STACKED_COLOR_RDX.png",
+      "6b186e4ce0427dfa172c4348": {
+        "id": "64305451fc3be5947773c339-6b186e4ce0427dfa172c4348",
+        "slug": "rachael-ray-presents",
+        "gridKey": "6b186e4ce0427dfa172c4348",
+        "name": "Rachael Ray Presents",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/5c24c092-2688-4fe2-9455-2141bbcbd485/Rachael_Ray_Presents_channel_logo_white_1500x1000.png",
         "callSign": "",
-        "key": "/library/parts/64305451fc3be5947773c339-6a300f72bab8b975e87ccc71.m3u8",
+        "key": "/library/parts/64305451fc3be5947773c339-6b186e4ce0427dfa172c4348.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -18973,19 +19038,6 @@
         ],
         "region": "gb"
       },
-      "6615522e50e81fa51eb0df60": {
-        "id": "64305451fc3be5947773c339-6615522e50e81fa51eb0df60",
-        "slug": "sonic-the-hedgehog",
-        "gridKey": "6615522e50e81fa51eb0df60",
-        "name": "Sonic The Hedgehog",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/dd0dbbb3-6169-4a44-976e-41598a438f2b/channel_logo_1500x1000_dark.png.png",
-        "callSign": "",
-        "key": "/library/parts/64305451fc3be5947773c339-6615522e50e81fa51eb0df60.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "gb"
-      },
       "65a061008b6d8fe79ee1ddc9": {
         "id": "64305451fc3be5947773c339-65a061008b6d8fe79ee1ddc9",
         "slug": "arthur",
@@ -19020,32 +19072,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/d71ef498-0483-4a1b-8439-1110a998205d/smurftv_logo_dark_-_Jordan_Warkol.png",
         "callSign": "",
         "key": "/library/parts/64305451fc3be5947773c339-639b8d803f4612cc150a5721.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "gb"
-      },
-      "6615522e50e81fa51eb0df61": {
-        "id": "64305451fc3be5947773c339-6615522e50e81fa51eb0df61",
-        "slug": "teletubbies",
-        "gridKey": "6615522e50e81fa51eb0df61",
-        "name": "Teletubbies",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f50e841a-8e39-441c-a7de-aa5925e6171a/teled39375085042573d5d6d78b53aca27b8.png",
-        "callSign": "",
-        "key": "/library/parts/64305451fc3be5947773c339-6615522e50e81fa51eb0df61.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "gb"
-      },
-      "6615522e50e81fa51eb0df62": {
-        "id": "64305451fc3be5947773c339-6615522e50e81fa51eb0df62",
-        "slug": "strawberry-shortcake",
-        "gridKey": "6615522e50e81fa51eb0df62",
-        "name": "Strawberry Shortcake",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a74135d4-23d5-4486-befc-af04b17b733b/strawberryshortcakeSSC_plex_color_logo_-_Chelsea_BandiRDX.png",
-        "callSign": "",
-        "key": "/library/parts/64305451fc3be5947773c339-6615522e50e81fa51eb0df62.m3u8",
         "genres": [
           "Kids & Family"
         ],
@@ -20977,6 +21003,19 @@
         ],
         "region": "au"
       },
+      "69ef8b53bc3725a10d8b1ea5": {
+        "id": "697140a85d851f5e69414688-69ef8b53bc3725a10d8b1ea5",
+        "slug": "wrestling-legends-tv",
+        "gridKey": "69ef8b53bc3725a10d8b1ea5",
+        "name": "Wrestling Legends TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/4342334a-34a6-458a-8e2b-b0adad8e3d40/Wrestling_Legends_TV_channel_logo_4c_1500x1000RDX.png",
+        "callSign": "",
+        "key": "/library/parts/697140a85d851f5e69414688-69ef8b53bc3725a10d8b1ea5.m3u8",
+        "genres": [
+          "Sports"
+        ],
+        "region": "au"
+      },
       "62280162c9f485cc7afe8c46": {
         "id": "697140a85d851f5e69414688-62280162c9f485cc7afe8c46",
         "slug": "powder-tv",
@@ -21406,6 +21445,32 @@
         ],
         "region": "au"
       },
+      "6b18a5585516ad63ee8c30df": {
+        "id": "697140a85d851f5e69414688-6b18a5585516ad63ee8c30df",
+        "slug": "swamp-people",
+        "gridKey": "6b18a5585516ad63ee8c30df",
+        "name": "Swamp People",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a249a283-9794-45a3-81eb-6fc2e5ed95cc/Swamp_People_channel_logo_4c_1500x1000.png",
+        "callSign": "",
+        "key": "/library/parts/697140a85d851f5e69414688-6b18a5585516ad63ee8c30df.m3u8",
+        "genres": [
+          "Reality"
+        ],
+        "region": "au"
+      },
+      "6b189fef64a181a6e9811cef": {
+        "id": "697140a85d851f5e69414688-6b189fef64a181a6e9811cef",
+        "slug": "mountain-men",
+        "gridKey": "6b189fef64a181a6e9811cef",
+        "name": "Mountain Men",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/6bf98a81-1c47-4b96-b2df-209ba877e4d9/Mountain_Men_channel_logo_4c_1500x1000.png",
+        "callSign": "",
+        "key": "/library/parts/697140a85d851f5e69414688-6b189fef64a181a6e9811cef.m3u8",
+        "genres": [
+          "Reality"
+        ],
+        "region": "au"
+      },
       "6515fa752ff655e77635c626": {
         "id": "697140a85d851f5e69414688-6515fa752ff655e77635c626",
         "slug": "the-osbournes",
@@ -21567,7 +21632,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/697140a85d851f5e69414688-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -23018,19 +23083,6 @@
         ],
         "region": "au"
       },
-      "6615522e50e81fa51eb0df60": {
-        "id": "697140a85d851f5e69414688-6615522e50e81fa51eb0df60",
-        "slug": "sonic-the-hedgehog",
-        "gridKey": "6615522e50e81fa51eb0df60",
-        "name": "Sonic The Hedgehog",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/dd0dbbb3-6169-4a44-976e-41598a438f2b/channel_logo_1500x1000_dark.png.png",
-        "callSign": "",
-        "key": "/library/parts/697140a85d851f5e69414688-6615522e50e81fa51eb0df60.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "au"
-      },
       "69a1f84e8d9f2822f6f50639": {
         "id": "697140a85d851f5e69414688-69a1f84e8d9f2822f6f50639",
         "slug": "beyblade-4",
@@ -23070,19 +23122,6 @@
         ],
         "region": "au"
       },
-      "6615522e50e81fa51eb0df61": {
-        "id": "697140a85d851f5e69414688-6615522e50e81fa51eb0df61",
-        "slug": "teletubbies",
-        "gridKey": "6615522e50e81fa51eb0df61",
-        "name": "Teletubbies",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/f50e841a-8e39-441c-a7de-aa5925e6171a/teled39375085042573d5d6d78b53aca27b8.png",
-        "callSign": "",
-        "key": "/library/parts/697140a85d851f5e69414688-6615522e50e81fa51eb0df61.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "au"
-      },
       "69333216ac5b3f9f53442374": {
         "id": "697140a85d851f5e69414688-69333216ac5b3f9f53442374",
         "slug": "baby-einstein",
@@ -23104,19 +23143,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/38d8759c-fb94-4154-ba4d-8450e99662cd/FilmRiseLogo_WigglesClassic_Color_Logo.png",
         "callSign": "",
         "key": "/library/parts/697140a85d851f5e69414688-68e0371d8bbd79d66c631ab2.m3u8",
-        "genres": [
-          "Kids & Family"
-        ],
-        "region": "au"
-      },
-      "6615522e50e81fa51eb0df62": {
-        "id": "697140a85d851f5e69414688-6615522e50e81fa51eb0df62",
-        "slug": "strawberry-shortcake",
-        "gridKey": "6615522e50e81fa51eb0df62",
-        "name": "Strawberry Shortcake",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a74135d4-23d5-4486-befc-af04b17b733b/strawberryshortcakeSSC_plex_color_logo_-_Chelsea_BandiRDX.png",
-        "callSign": "",
-        "key": "/library/parts/697140a85d851f5e69414688-6615522e50e81fa51eb0df62.m3u8",
         "genres": [
           "Kids & Family"
         ],
@@ -25165,6 +25191,32 @@
         ],
         "region": "nz"
       },
+      "6b18a5585516ad63ee8c30df": {
+        "id": "5e20b730f2f8d5003d739db7-6b18a5585516ad63ee8c30df",
+        "slug": "swamp-people",
+        "gridKey": "6b18a5585516ad63ee8c30df",
+        "name": "Swamp People",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a249a283-9794-45a3-81eb-6fc2e5ed95cc/Swamp_People_channel_logo_4c_1500x1000.png",
+        "callSign": "",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-6b18a5585516ad63ee8c30df.m3u8",
+        "genres": [
+          "Reality"
+        ],
+        "region": "nz"
+      },
+      "6b189fef64a181a6e9811cef": {
+        "id": "5e20b730f2f8d5003d739db7-6b189fef64a181a6e9811cef",
+        "slug": "mountain-men",
+        "gridKey": "6b189fef64a181a6e9811cef",
+        "name": "Mountain Men",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/6bf98a81-1c47-4b96-b2df-209ba877e4d9/Mountain_Men_channel_logo_4c_1500x1000.png",
+        "callSign": "",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-6b189fef64a181a6e9811cef.m3u8",
+        "genres": [
+          "Reality"
+        ],
+        "region": "nz"
+      },
       "666e1820ce73ed6023b55a11": {
         "id": "5e20b730f2f8d5003d739db7-666e1820ce73ed6023b55a11",
         "slug": "ice-pilots-nwt",
@@ -25248,7 +25300,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -28838,7 +28890,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/608049aefa2b8ae93c2c3a63-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -32532,7 +32584,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/643054b1fc3be59477853717-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -35758,7 +35810,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/6430aa45fc3be5947780904e-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -37575,6 +37627,19 @@
         ],
         "region": "de"
       },
+      "6b1b281095964bce5e1e73fb": {
+        "id": "635177ecff6cd5445d7f9b0b-6b1b281095964bce5e1e73fb",
+        "slug": "amc-stories",
+        "gridKey": "6b1b281095964bce5e1e73fb",
+        "name": "AMC Stories",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/25ab2e84-6ac4-47a8-9b4d-474b55fc1e11/amc_stories_Color_Blue_logo_dark_-_Josephine_Kroetz.png",
+        "callSign": "",
+        "key": "/library/parts/635177ecff6cd5445d7f9b0b-6b1b281095964bce5e1e73fb.m3u8",
+        "genres": [
+          "Bingeworthy"
+        ],
+        "region": "de"
+      },
       "69c19fff389fe3969ae5b8bd": {
         "id": "635177ecff6cd5445d7f9b0b-69c19fff389fe3969ae5b8bd",
         "slug": "hells-kitchen-4",
@@ -37674,6 +37739,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/0c03bf0b-5b5c-47e5-92fd-4b2bab22c116/Cop_Stories_Schnell_ermittelt_logo_dark_-_Josephine_Kroetz.png",
         "callSign": "",
         "key": "/library/parts/635177ecff6cd5445d7f9b0b-6aff478e5921954562c071d4.m3u8",
+        "genres": [
+          "Bingeworthy"
+        ],
+        "region": "de"
+      },
+      "6b1b2e6c95964bce5e1e73ff": {
+        "id": "635177ecff6cd5445d7f9b0b-6b1b2e6c95964bce5e1e73ff",
+        "slug": "crimify",
+        "gridKey": "6b1b2e6c95964bce5e1e73ff",
+        "name": "Crimify",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/42a745c1-6f61-4944-a970-2292c84167e8/Crimify_logo_dark_-_Josephine_Kroetz.png",
+        "callSign": "",
+        "key": "/library/parts/635177ecff6cd5445d7f9b0b-6b1b2e6c95964bce5e1e73ff.m3u8",
         "genres": [
           "Bingeworthy"
         ],
@@ -37848,6 +37926,19 @@
         ],
         "region": "de"
       },
+      "6b1b271b95964bce5e1e73f9": {
+        "id": "635177ecff6cd5445d7f9b0b-6b1b271b95964bce5e1e73f9",
+        "slug": "all-romance",
+        "gridKey": "6b1b271b95964bce5e1e73f9",
+        "name": "All Romance",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/daf45cd9-b29a-4080-a735-9b3828e39201/1500x1000_channel_logo_dark_ALLROMANCE_-_Josephine_KroetzWHT.png",
+        "callSign": "",
+        "key": "/library/parts/635177ecff6cd5445d7f9b0b-6b1b271b95964bce5e1e73f9.m3u8",
+        "genres": [
+          "Movies"
+        ],
+        "region": "de"
+      },
       "688d222aa6fe30698ab41f67": {
         "id": "635177ecff6cd5445d7f9b0b-688d222aa6fe30698ab41f67",
         "slug": "horror-comedy",
@@ -37882,6 +37973,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/f24b438c-75cb-4b66-b6cd-7d413935dfff/wedo-movies_1500x1000_white.png",
         "callSign": "",
         "key": "/library/parts/635177ecff6cd5445d7f9b0b-642d66522476824150b0a6e7.m3u8",
+        "genres": [
+          "Movies"
+        ],
+        "region": "de"
+      },
+      "6b1b2cb095964bce5e1e73fd": {
+        "id": "635177ecff6cd5445d7f9b0b-6b1b2cb095964bce5e1e73fd",
+        "slug": "artflix-filmklassiker",
+        "gridKey": "6b1b2cb095964bce5e1e73fd",
+        "name": "ARTFLIX - Filmklassiker",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a782a9d5-1740-419a-8d5b-e4ea4e2bd599/Artflix_Channel_Logo_dark_-_Josephine_Kroetz.png",
+        "callSign": "",
+        "key": "/library/parts/635177ecff6cd5445d7f9b0b-6b1b2cb095964bce5e1e73fd.m3u8",
         "genres": [
           "Movies"
         ],
@@ -38563,19 +38667,6 @@
         ],
         "region": "de"
       },
-      "677f008707d7949c690f3170": {
-        "id": "635177ecff6cd5445d7f9b0b-677f008707d7949c690f3170",
-        "slug": "more-than-sports-tv",
-        "gridKey": "677f008707d7949c690f3170",
-        "name": "More than Sports TV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/2462c422-369d-43f5-9742-8ec00cda1f5c/Marketing_assets_MTS_logo_1500x1000_all_whiteRDX.png",
-        "callSign": "",
-        "key": "/library/parts/635177ecff6cd5445d7f9b0b-677f008707d7949c690f3170.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "de"
-      },
       "61a945156547ba4d6d238dc9": {
         "id": "635177ecff6cd5445d7f9b0b-61a945156547ba4d6d238dc9",
         "slug": "racing-america",
@@ -39036,7 +39127,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/635177ecff6cd5445d7f9b0b-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -42236,7 +42327,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/646546f35db8ada4c8edd7e5-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -45072,7 +45163,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/698f7631338300003d436270-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -47466,7 +47557,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -49730,7 +49821,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -52449,7 +52540,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66f6b947515e742745f5ca34.m3u8",
         "genres": [
@@ -55480,7 +55571,7 @@
         "slug": "21-jump-street-2",
         "gridKey": "66f6b947515e742745f5ca34",
         "name": "21 Jump Street",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66f6b947515e742745f5ca34.m3u8",
         "genres": [
