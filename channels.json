@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T23:54:10.259310+00:00",
+  "generated": "2026-12-28T03:40:09.872548+00:00",
   "channels": {
     "us": {
       "66635fc0ca7b22f4c3a2d743": {
@@ -2181,19 +2181,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/5c3ddbf2-e5f5-4764-92eb-8276e6a54e38/pbtv_1_1500_x_1000___Logo_Dark_BG_1__-_Ari_Brock.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-6583507e0938f2993a23375c.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "us"
-      },
-      "6759a32270e41582b1b7a236": {
-        "id": "6a1610bebdf296985fd95603-6759a32270e41582b1b7a236",
-        "slug": "nesn-nation",
-        "gridKey": "6759a32270e41582b1b7a236",
-        "name": "NESN NATION",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/ccd78f14-bcae-425b-8e81-0570914550b0/NESN_Logo_WHTRDX2.png",
-        "callSign": "",
-        "key": "/library/parts/6a1610bebdf296985fd95603-6759a32270e41582b1b7a236.m3u8",
         "genres": [
           "Sports"
         ],
@@ -13628,19 +13615,6 @@
         ],
         "region": "ca"
       },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "647f8d22a2fc3fadb4721685-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-5ef11487d33ab9004048a1d3.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "ca"
-      },
       "608aec5fa09205002da4f28f": {
         "id": "647f8d22a2fc3fadb4721685-608aec5fa09205002da4f28f",
         "slug": "complex-tv",
@@ -18895,19 +18869,6 @@
         ],
         "region": "gb"
       },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "64305451fc3be5947773c339-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/64305451fc3be5947773c339-5ef11487d33ab9004048a1d3.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "gb"
-      },
       "5ef11487d33ab9004048a1d9": {
         "id": "64305451fc3be5947773c339-5ef11487d33ab9004048a1d9",
         "slug": "revry",
@@ -22953,19 +22914,6 @@
         ],
         "region": "au"
       },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "697140a85d851f5e69414688-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/697140a85d851f5e69414688-5ef11487d33ab9004048a1d3.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "au"
-      },
       "5f07e9fdf313eb0041bbecda": {
         "id": "697140a85d851f5e69414688-5f07e9fdf313eb0041bbecda",
         "slug": "cooking-panda",
@@ -26621,19 +26569,6 @@
         ],
         "region": "nz"
       },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d3.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "nz"
-      },
       "5f07e9fdf313eb0041bbecda": {
         "id": "5e20b730f2f8d5003d739db7-5f07e9fdf313eb0041bbecda",
         "slug": "cooking-panda",
@@ -29816,19 +29751,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/d6025660-0b4a-4851-a805-4c61545642f9/glewed-tv.png",
         "callSign": "",
         "key": "/library/parts/608049aefa2b8ae93c2c3a63-5eea605474085f0040ddc76d.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "mx"
-      },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "608049aefa2b8ae93c2c3a63-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/608049aefa2b8ae93c2c3a63-5ef11487d33ab9004048a1d3.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -33346,19 +33268,6 @@
         ],
         "region": "es"
       },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "643054b1fc3be59477853717-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/643054b1fc3be59477853717-5ef11487d33ab9004048a1d3.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "es"
-      },
       "63894c1965b848bf2c8a7800": {
         "id": "643054b1fc3be59477853717-63894c1965b848bf2c8a7800",
         "slug": "5-minute-crafts",
@@ -36606,19 +36515,6 @@
         "logo": "https://provider-static.plex.tv/2/epg/channels/logos/gracenote/280e5bc9b7e116f901b3258fea16c453.png",
         "callSign": "TBRCSTR",
         "key": "/library/parts/6430aa45fc3be5947780904e-5efe1de6e0b3f5003f5d9f88.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "fr"
-      },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "6430aa45fc3be5947780904e-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/6430aa45fc3be5947780904e-5ef11487d33ab9004048a1d3.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -40006,19 +39902,6 @@
         ],
         "region": "de"
       },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "635177ecff6cd5445d7f9b0b-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/635177ecff6cd5445d7f9b0b-5ef11487d33ab9004048a1d3.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "de"
-      },
       "5eea605474085f0040ddc76d": {
         "id": "635177ecff6cd5445d7f9b0b-5eea605474085f0040ddc76d",
         "slug": "glewed-tv",
@@ -43076,19 +42959,6 @@
         ],
         "region": "br"
       },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "646546f35db8ada4c8edd7e5-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/646546f35db8ada4c8edd7e5-5ef11487d33ab9004048a1d3.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "br"
-      },
       "63894c1965b848bf2c8a7800": {
         "id": "646546f35db8ada4c8edd7e5-63894c1965b848bf2c8a7800",
         "slug": "5-minute-crafts",
@@ -45977,19 +45847,6 @@
         ],
         "region": "in"
       },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "698f7631338300003d436270-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/698f7631338300003d436270-5ef11487d33ab9004048a1d3.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "in"
-      },
       "5f8746eabd529300418246d9": {
         "id": "698f7631338300003d436270-5f8746eabd529300418246d9",
         "slug": "gusto-tv",
@@ -48267,19 +48124,6 @@
         ],
         "region": "jp"
       },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d3.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "jp"
-      },
       "5f07e9fdf313eb0041bbecda": {
         "id": "5e20b730f2f8d5003d739db7-5f07e9fdf313eb0041bbecda",
         "slug": "cooking-panda",
@@ -50526,19 +50370,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/f9b44328-8571-4e8a-9066-022bd8665082/cinepride-logo.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-62167144ab2095ca85353ad6.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "kr"
-      },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d3.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -53588,19 +53419,6 @@
         ],
         "region": "se"
       },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d3.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "se"
-      },
       "5f07e9fdf313eb0041bbecda": {
         "id": "5e20b730f2f8d5003d739db7-5f07e9fdf313eb0041bbecda",
         "slug": "cooking-panda",
@@ -56471,19 +56289,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/f9b44328-8571-4e8a-9066-022bd8665082/cinepride-logo.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-62167144ab2095ca85353ad6.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "nl"
-      },
-      "5ef11487d33ab9004048a1d3": {
-        "id": "5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d3",
-        "slug": "boot",
-        "gridKey": "5ef11487d33ab9004048a1d3",
-        "name": "BOOT",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-5ef11487d33ab9004048a1d3.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
